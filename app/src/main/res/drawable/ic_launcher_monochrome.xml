@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The tester for themed icons: the system uses only the opacity -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.065"
+        android:scaleY="0.065"
+        android:translateX="20.72"
+        android:translateY="20.785">
+        <!-- side of the tester -->
+        <path
+            android:fillColor="#80FFFFFF"
+            android:pathData="M199,739V792A136,136 0 0 0 335,928H689A136,136 0 0 0 825,792V739A136,136 0 0 1 689,875H335A136,136 0 0 1 199,739Z" />
+        <!-- front, with the screen, the dial and its positions cut out -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M335,94H689A136,136 0 0 1 825,230V739A136,136 0 0 1 689,875H335A136,136 0 0 1 199,739V230A136,136 0 0 1 335,94ZM340,158H684A82,82 0 0 1 766,240V330A82,82 0 0 1 684,412H340A82,82 0 0 1 258,330V240A82,82 0 0 1 340,158ZM323.5,527A16.5,16.5 0 1 1 356.5,527A16.5,16.5 0 1 1 323.5,527ZM370.5,482A16.5,16.5 0 1 1 403.5,482A16.5,16.5 0 1 1 370.5,482ZM429.5,454A16.5,16.5 0 1 1 462.5,454A16.5,16.5 0 1 1 429.5,454ZM495.5,444A16.5,16.5 0 1 1 528.5,444A16.5,16.5 0 1 1 495.5,444ZM561.5,454A16.5,16.5 0 1 1 594.5,454A16.5,16.5 0 1 1 561.5,454ZM620.5,482A16.5,16.5 0 1 1 653.5,482A16.5,16.5 0 1 1 620.5,482ZM667.5,527A16.5,16.5 0 1 1 700.5,527A16.5,16.5 0 1 1 667.5,527ZM525.9,637.7A17,17 0 0 1 498.1,618.3L551.1,542.3A17,17 0 0 1 578.9,561.7ZM370,596A162,162 0 1 0 654,596A147,147 0 1 1 370,596Z" />
+        <!-- edge of the dial -->
+        <path
+            android:fillColor="#80FFFFFF"
+            android:pathData="M370,596A162,162 0 1 0 654,596A147,147 0 1 1 370,596Z" />
+        <!-- trace -->
+        <path
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="29"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M315,287H410L457,217L530,344L569,287H642" />
+        <!-- status light -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M683,287A22,22 0 1 1 727,287A22,22 0 1 1 683,287Z" />
+    </group>
+</vector>

@@ -1,29 +1,108 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- A bench tester: a trace on the screen and a dial below it -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- phone body -->
-    <path
-        android:fillColor="#00000000"
-        android:strokeColor="#E6FBFF"
-        android:strokeWidth="4"
-        android:pathData="M42,30 L66,30 Q72,30 72,36 L72,72 Q72,78 66,78 L42,78 Q36,78 36,72 L36,36 Q36,30 42,30 Z" />
-    <!-- earpiece -->
-    <path
-        android:fillColor="#E6FBFF"
-        android:pathData="M49,35 L59,35 Q60.5,35 60.5,36.5 Q60.5,38 59,38 L49,38 Q47.5,38 47.5,36.5 Q47.5,35 49,35 Z" />
-    <!-- pulse trace -->
-    <path
-        android:fillColor="#00000000"
-        android:strokeColor="#4FD8EB"
-        android:strokeWidth="3.5"
-        android:strokeLineCap="round"
-        android:strokeLineJoin="round"
-        android:pathData="M40,56 L46,56 L49,48 L54,64 L58,52 L61,56 L68,56" />
-    <!-- status dot -->
-    <path
-        android:fillColor="#7EDB98"
-        android:pathData="M54,70 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+    <group
+        android:scaleX="0.065"
+        android:scaleY="0.065"
+        android:translateX="20.72"
+        android:translateY="20.785">
+        <!-- side of the tester -->
+        <path
+            android:fillColor="#52A5B1"
+            android:pathData="M335,146H689A136,136 0 0 1 825,282V792A136,136 0 0 1 689,928H335A136,136 0 0 1 199,792V282A136,136 0 0 1 335,146Z" />
+        <!-- front -->
+        <path android:pathData="M335,94H689A136,136 0 0 1 825,230V739A136,136 0 0 1 689,875H335A136,136 0 0 1 199,739V230A136,136 0 0 1 335,94Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="0"
+                    android:startY="94"
+                    android:endX="0"
+                    android:endY="875">
+                    <item android:offset="0" android:color="#F8FFFF" />
+                    <item android:offset="0.018" android:color="#C1F3F6" />
+                    <item android:offset="0.45" android:color="#C9F5F8" />
+                    <item android:offset="1" android:color="#AFE8ED" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- edge of the screen -->
+        <path android:pathData="M342,153H682A85,85 0 0 1 767,238V327A85,85 0 0 1 682,412H342A85,85 0 0 1 257,327V238A85,85 0 0 1 342,153Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="0"
+                    android:startY="153"
+                    android:endX="0"
+                    android:endY="412">
+                    <item android:offset="0" android:color="#044050" />
+                    <item android:offset="1" android:color="#002433" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- screen -->
+        <path
+            android:fillColor="#022835"
+            android:pathData="M342,160H682A81,81 0 0 1 763,241V329A81,81 0 0 1 682,410H342A81,81 0 0 1 261,329V241A81,81 0 0 1 342,160Z" />
+        <!-- trace -->
+        <path
+            android:strokeColor="#6CF8C6"
+            android:strokeWidth="29"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M315,287H410L457,217L530,344L569,287H642" />
+        <!-- status light -->
+        <path
+            android:fillColor="#FFC006"
+            android:pathData="M683,287A22,22 0 1 1 727,287A22,22 0 1 1 683,287Z" />
+        <!-- positions of the dial -->
+        <path
+            android:fillColor="#021F36"
+            android:pathData="M323,527A17,17 0 1 1 357,527A17,17 0 1 1 323,527ZM370,482A17,17 0 1 1 404,482A17,17 0 1 1 370,482ZM429,454A17,17 0 1 1 463,454A17,17 0 1 1 429,454ZM495,444A17,17 0 1 1 529,444A17,17 0 1 1 495,444ZM561,454A17,17 0 1 1 595,454A17,17 0 1 1 561,454ZM620,482A17,17 0 1 1 654,482A17,17 0 1 1 620,482ZM667,527A17,17 0 1 1 701,527A17,17 0 1 1 667,527Z" />
+        <!-- shadow of the dial -->
+        <path android:pathData="M328,670A184,184 0 1 1 696,670A184,184 0 1 1 328,670Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="radial"
+                    android:centerX="512"
+                    android:centerY="670"
+                    android:gradientRadius="184">
+                    <item android:offset="0" android:color="#C700545D" />
+                    <item android:offset="0.674" android:color="#C700545D" />
+                    <item android:offset="0.739" android:color="#A700545D" />
+                    <item android:offset="0.804" android:color="#6300545D" />
+                    <item android:offset="0.87" android:color="#2000545D" />
+                    <item android:offset="0.935" android:color="#0500545D" />
+                    <item android:offset="1" android:color="#0000545D" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- dial -->
+        <path android:pathData="M362,654A150,150 0 1 1 662,654A150,150 0 1 1 362,654Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="0"
+                    android:startY="504"
+                    android:endX="0"
+                    android:endY="804">
+                    <item android:offset="0" android:color="#EAFFF9" />
+                    <item android:offset="0.04" android:color="#D1FBF2" />
+                    <item android:offset="1" android:color="#A8F3DF" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- pointer -->
+        <path
+            android:strokeColor="#022239"
+            android:strokeWidth="34"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M512,628L565,552" />
+    </group>
 </vector>
